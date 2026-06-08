@@ -209,6 +209,8 @@ A curated list of awesome data visualization resources, tools and communities.
 - [SciVisColor](https://sciviscolor.org/)
 - [Sim-Daltonism](https://michelf.ca/projects/sim-daltonism)
 - [Viz-Palette](https://projects.susielu.com/viz-palette)
+### AI Verification APIs
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Remote MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 ### Gif
 - [Data Gif Maker](https://datagifmaker.withgoogle.com/)
 - [Gifski](https://gif.ski/)
